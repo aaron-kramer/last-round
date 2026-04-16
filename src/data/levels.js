@@ -1,0 +1,35 @@
+export const LEVELS = [
+  {
+    id: 1,
+    name: 'HAPPY HOUR',
+    subtitle: 'Just a little spill',
+    description: 'Light spillage · Easy',
+    numPuddles: 5,
+    puddleSizeMin: 2.0,
+    puddleSizeMax: 3.0,
+    targetClean: 90,
+    starTimes: [20, 35, 55], // seconds for 3/2/1 star
+  },
+  {
+    id: 2,
+    name: 'FRIDAY NIGHT',
+    subtitle: 'It happens',
+    description: 'Moderate spillage · Medium',
+    numPuddles: 10,
+    puddleSizeMin: 2.0,
+    puddleSizeMax: 3.5,
+    targetClean: 88,
+    starTimes: [30, 50, 75],
+  },
+  {
+    id: 3,
+    name: 'LAST CALL',
+    subtitle: 'Close the bar already',
+    description: 'Big mess · Hard',
+    numPuddles: 16,
+    puddleSizeMin: 2.5,
+    puddleSizeMax: 4.5,
+    targetClean: 85,
+    starTimes: [45, 70, 100],
+  },
+]
